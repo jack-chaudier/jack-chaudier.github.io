@@ -51,7 +51,8 @@
             <p>
                 I’m an AI engineer on the platform team at The Nuclear Company. I studied
                 computer science at the University of Michigan, and I like knowing how the
-                layers underneath work, so I have also written a microkernel and a game engine.
+                layers underneath work, so I have also written an operating system kernel and a
+                game engine.
             </p>
             <ul class="links">
                 <li><a href="mailto:jackchaudier@gmail.com">Email</a></li>
@@ -89,15 +90,16 @@
             <h3><a href="https://github.com/jack-chaudier/ocean-linux">Ocean Linux</a></h3>
             <p class="meta">Open source · C · x86_64</p>
             <p>
-                A microkernel written from scratch: physical and virtual memory management,
-                a preemptive scheduler, capability-based IPC, and a small userspace.
+                A kernel written from scratch: buddy and slab allocators, 4-level paging,
+                fork and exec, synchronous message-passing IPC, and a small userspace shell.
             </p>
 
             <h3><a href="https://github.com/jack-chaudier/fr-ocean-engine">FR-Ocean Engine</a></h3>
             <p class="meta">Open source · C++17 · Lua · SDL2 · Box2D</p>
             <p>
-                A 2D game engine with a C++ core and Lua scripting for game logic, with
-                sample games built on it.
+                A small 2D game engine, about 1,800 lines of C++. Games are Lua components
+                attached to actors described in JSON scenes, and the tests include a bot that
+                plays the sample platformer through to the end.
             </p>
 
             <h3>Compiler</h3>
